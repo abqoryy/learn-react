@@ -1,0 +1,123 @@
+
+header {
+    text-align: center;
+}
+
+header > img {
+    width: 500px;
+}
+
+header > h1 {
+    margin-top: 20px;
+    font-size: 2.5rem;
+}
+
+header > h3 {
+    margin-top: 10px;
+}
+
+header > a {
+    display: block;
+    margin-top: 30px;
+}
+
+header > div {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+header > div img {
+    width: 20px;
+    margin-right: 8px;
+}
+
+header button {
+    border: none;
+    background: none;
+    outline: none;
+
+    width: 220px;
+    font-size: 16px;
+    font-family: inherit;
+    font-weight: 300;
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 0;
+    background-color: blueviolet;
+    border-radius: 15px;
+}
+
+.email-btn {
+    background-color: aliceblue;
+    border: 1px solid black;
+    color: black;
+}
+
+.linkedin-btn {
+    background-color: #297fe4;
+    color: black;
+}
+
+main {
+    display: flex;
+    margin-top: 100px;
+    align-items: center;
+    flex-direction: column;
+    gap: 5rem;
+}
+
+.about > h2, .interest > h2{
+    text-align: center;
+    font-size: 2rem;
+}
+
+.about > p {
+    margin-top: 20px;
+    max-width: 650px;
+    text-align: center;
+    line-height: 1.8;
+    font-size: 1.3rem;
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    padding: 50px 20px;
+}
+
+.card {
+    width: 250px;
+    height: 300px;
+    border-radius: 25px;
+    
+    background-size: cover;
+
+    display: flex;
+    justify-content: center;
+}
+
+.card > h3 {
+    align-self: flex-end;
+    color: white;
+    margin-bottom: 20px;
+    font-weight: 400;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+    gap: 20px;
+}
+
+footer > img {
+    width: 30px;
+}
